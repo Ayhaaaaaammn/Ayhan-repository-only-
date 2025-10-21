@@ -1,2 +1,4 @@
-print('hello git')
-print('second change')
+Hello git
+Hello my git
+
+ещё правка
